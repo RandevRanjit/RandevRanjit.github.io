@@ -9,9 +9,9 @@ metrics:
   - { label: "Accelerator (block)", value: "4,433 LUT", source: "ca-accelerator: extracted/Phase4/Phase4/Phase_4_SOC_Report.pdf Table 3 — u_automaton hierarchical utilisation (re-read 2026-09-11)" }
   - { label: "Whole SoC fill", value: "96.0% BRAM", source: "ca-accelerator: Phase_4_SOC_Report.pdf Table 1 + Fig. 5 — 72/75 BRAM36 post-implementation (re-read 2026-09-11)" }
   - { label: "Rule space", value: "256 rules", source: "ca-accelerator: extracted/Phase2/Phase2/unit_automaton.sv:281-282 (nb_idx = {L,M,R}; nxt = rule_eff[nb_idx]) — re-checked 2026-09-11" }
-  - { label: "Functional coverage", value: "100% stmt/branch/cond/FSM", source: "ca-accelerator: Phase_2_SOC_Report.pdf §4.2 — Questa; toggle 30.4%, justified in §5 (re-read 2026-09-11)" }
+  - { label: "Code coverage", value: "100% stmt/branch/cond/FSM", source: "ca-accelerator: Phase_2_SOC_Report.pdf §4.2 — Questa; toggle 30.4%, justified in §5 (re-read 2026-09-11)" }
   - { label: "Handshake SVA", value: "5 asserts + 1 cover", source: "ca-accelerator: extracted/Phase2/Phase2/automaton_Testbench.sv:502,506,510,514,518,522 (grep, 2026-09-11)" }
-role: Designed unit_automaton from scratch (programmable rule-as-lookup, 32-bit LFSR seed, 3-state compute/write FSM, byte-lane framestore writes with req/ack backpressure), wrote a coverage-driven testbench to 100% statement/branch/condition/FSM coverage, integrated it into the drawing engine replacing a dummy slot, drove it from a RISC-V MMIO program, and closed it through Vivado synthesis + implementation on Artix-7 with a live monitor demo.
+role: Designed unit_automaton from scratch (programmable rule-as-lookup, 32-bit LFSR seed, 3-state compute/write FSM, byte-lane framestore writes with req/ack backpressure), wrote a coverage-driven testbench to 100% statement/branch/condition/FSM coverage, integrated it into the drawing engine replacing a dummy slot, drove it from a RISC-V MMIO program, and took it through Vivado synthesis + implementation on Artix-7 with a live monitor demo.
 status: case-study
 repo: { kind: case-study }
 dates: "2025–26"

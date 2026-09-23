@@ -9,7 +9,7 @@ metrics:
   - { label: "Slice LUTs", value: "2,068 / 2,400 (86%)", source: "comp22111-processor: synthesis/Stump_Board/Stump_Board.mrp:24" }
   - { label: "Occupied slices", value: "591 / 600 (98%)", source: "comp22111-processor: synthesis/Stump_Board/Stump_Board.mrp:37" }
   - { label: "Slice registers", value: "1,052 / 4,800 (21%)", source: "comp22111-processor: synthesis/Stump_Board/Stump_Board.mrp:19-20" }
-  - { label: "Timing score", value: "0 (timing met)", source: "comp22111-processor: synthesis/Stump_Board/Stump_Board.par:152,179" }
+  - { label: "Timing score", value: "0 (no clock constraint set)", source: "comp22111-processor: synthesis/Stump_Board/Stump_Board.par:152,179" }
 role: Authored the datapath (ALU, barrel shifter, sign-extender, 8-register file with R0=0 / R7=PC, operand muxes), the 3-state control FSM (FETCH/EXECUTE/MEMORY) and the control-decode logic, and implemented the LDST and BCC instruction paths. Top-level board wrapper and 1.5k-line memory model were provided. Wrote test programs in Stump assembly including a Battleship game driving a memory-mapped 8×8 LED matrix.
 status: working
 repo: { kind: case-study }
@@ -17,9 +17,9 @@ dates: "2024–25"
 ---
 
 The Manchester Stump is a 16-bit, ARM-flavoured load/store RISC machine.
-I built it bottom-up in Verilog, from register-transfer primitives up to a working processor, then took it through synthesis, place-and-route, and timing closure on a real Spartan-6 FPGA.
+I built it bottom-up in Verilog, from register-transfer primitives up to a working processor, then took it through synthesis and place-and-route on a real Spartan-6 FPGA.
 It's the first design I carried all the way through an FPGA back-end flow.
-And it fits a near-full part with timing met.
+And it fits a near-full part: 98% of slices occupied.
 
 ## What it actually is
 
@@ -134,6 +134,6 @@ Verification is testbench-driven the classic Verilog way: `Stump_Testbench.v` an
 
 ## Honest scope
 
-Guided coursework (COMP22111, Processor Microarchitecture): the top-level skeleton, memory model, and board wrapper were provided; I built the processor's brain — datapath, control FSM, control-decode, ALU, and the LDST/BCC instruction paths. The defensible line is the true one: I designed a multi-cycle 16-bit RISC processor in Verilog and closed it on a Spartan-6 at 98% device occupancy with timing met.
+Guided coursework (COMP22111, Processor Microarchitecture): the top-level skeleton, memory model, and board wrapper were provided; I built the processor's brain — datapath, control FSM, control-decode, ALU, and the LDST/BCC instruction paths. The defensible line is the true one: I designed a multi-cycle 16-bit RISC processor in Verilog and placed and routed it on a Spartan-6 at 98% slice occupancy.
 
 _Private UoM coursework on internal GitLab — presented as a case study, no public code link._
