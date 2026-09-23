@@ -1,9 +1,9 @@
 export const site = {
   name: 'Randev Ranjit',
   spine: 'Designed and engineered, artfully — silicon to software.',
-  bsc: 'BSc Computer Science, University of Manchester (2023–2026)',
+  bsc: 'BSc Computer Science, University of Manchester (2022–2026)',
   msc: 'MSc Computer & Embedded Systems Engineering (CESE), TU Delft (Sept 2026–2028)',
-  location: 'Manchester, UK',
+  location: 'Delft, NL',
   links: {
     github: 'https://github.com/RandevRanjit',
     linkedin: 'https://www.linkedin.com/in/randev-ranjit-computer-science/',

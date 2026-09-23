@@ -16,7 +16,7 @@
 #cover(
   "Randev Ranjit",
   "Designed and engineered, artfully. Silicon to software.",
-  "BSc Computer Science, Manchester (2023–2026) · Incoming MSc Computer & Embedded Systems Engineering, TU Delft (Sept 2026)",
+  "MSc Computer & Embedded Systems Engineering, TU Delft (2026–2028) · BSc Computer Science, Manchester (2022–2026)",
 )
 
 // --- index ---
